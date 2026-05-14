@@ -1,0 +1,45 @@
+{
+    "7119910363": {
+        "profit": 240,
+        "buy_total": 1740,
+        "win_total": 1500,
+        "records": [
+            {
+                "customer": "-",
+                "lotto": "-",
+                "buy": 0,
+                "win": 0,
+                "profit": 0,
+                "note": "-",
+                "time": "16:05:45"
+            },
+            {
+                "customer": "Phakawan Kankong",
+                "lotto": "หวยลาว",
+                "buy": 380,
+                "win": 500,
+                "profit": -120,
+                "note": "รับมือเก็บลูกค้า",
+                "time": "16:05:52"
+            },
+            {
+                "customer": "am-4289",
+                "lotto": "ลาว VIP",
+                "buy": 680,
+                "win": 500,
+                "profit": 180,
+                "note": "รับมือเก็บลูกค้า",
+                "time": "16:06:27"
+            },
+            {
+                "customer": "am-4289",
+                "lotto": "ลาว VIP",
+                "buy": 680,
+                "win": 500,
+                "profit": 180,
+                "note": "รับมือเก็บลูกค้า",
+                "time": "16:07:34"
+            }
+        ]
+    }
+}
